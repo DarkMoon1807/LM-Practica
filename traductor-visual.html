@@ -1,12 +1,64 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="es">
+
 <head>
-    <meta charset='utf-8'>
+    <meta charset="UTF-8" />
     <meta name='viewport' content='width=device-width, initial-scale=1'>
-    <title>Page Title</title>
+    <title>Códigos y señales: forulario</title>
     <link rel='stylesheet' href='main.css'>
 </head>
+
 <body>
-    
+    <h2>Recibir avisos y materiales de estudio</h2>
+    <p>Si quieres recibir fichas de práctica, bibliografía o avisos de nuevas entradas del archivo, deja tus datos.</p>
+
+    <form action="#" method="post">
+        <div>
+            <label for="nombre">Nombre o apodo</label>
+            <input id="nombre" name="nombre" type="text" required autocomplete="name" />
+        </div>
+
+        <div>
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" required autocomplete="email" />
+        </div>
+
+        <fieldset>
+            <legend>Ámbitos que te interesan</legend>
+            <label><input type="checkbox" name="ambitos" value="clasicos" /> Códigos clásicos</label>
+            <label><input type="checkbox" name="ambitos" value="deporte" /> Deporte y aventura</label>
+            <label><input type="checkbox" name="ambitos" value="mar-aire" /> Mar y aire</label>
+        </fieldset>
+
+        <div>
+            <label for="nivel">Nivel actual</label>
+            <select id="nivel" name="nivel">
+                <option value="inicial">Inicial / curiosidad</option>
+                <option value="intermedio">Intermedio / práctica</option>
+                <option value="avanzado">Técnico o docente</option>
+            </select>
+        </div>
+
+        <div>
+            <label for="consulta">Duda o tema que te gustaría ver</label>
+            <textarea id="consulta" name="consulta" rows="4"></textarea>
+        </div>
+
+        <div>
+            <label>
+                <input type="checkbox" name="privacidad" required />
+                Acepto que estos datos solo se usen para responder a mi solicitud.
+            </label>
+        </div>
+
+        <button type="submit">Solicitar información</button>
+        <button type="reset">Eliminar</button>
+    </form>
+
+    <footer>
+        <p>Códigos y señales — Archivo de comunicación codificada © 2026 Códigos y señales · Redacción bajo CC BY-NC-SA
+            4.0</p>
+    </footer>
 </body>
+
 </html>
